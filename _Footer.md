@@ -85,8 +85,7 @@ Devido a grande similaridade entre cada processo de cada função do sistema, um
     Contém as classes e funcionalidade referentes a geração e o mantimento dos logs gerados pelo uso do usuário, pode se dizer que é a parte de pertinência do sistema.
 
 ## Visualização do Processo 
-Todas as funcionalidade do vgit são independentes entre si, exceto o log, o que torna cada processo autocontido e não interferindo nos outros, mesmo que alguns sejam sequências de outros, como o add, commit e push que são processos sequenciais, mas são executados individualmente. Mas mesmo com essa ligação entre essas funcionalidades elas ainda podem ser executadas sem erros sem a execução das anteriores, isso depende da intenção do usuário.
-
+Todas as funcionalidade do vgit são independentes entre si, exceto o log, o que torna cada processo autocontido e não interferindo nos outros, mesmo que alguns sejam sequências de outros, como o add, commit e push que são processos sequenciais, mas são executados individualmente. Mas mesmo com essa ligação entre essas funcionalidades elas ainda podem ser executadas sem erros sem a execução das anteriores, isso depende da intenção do usuário.\
 A única exceção é log que depende da funcionalidade executada. O log sempre será executado após uma das funcionalidades seja executado para manter o histórico. 
 
 ## Visualização da Implantação
